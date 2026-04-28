@@ -2,7 +2,7 @@
 
 This is a production-ready starter template for building full-stack applications using Cloudflare Workers for the backend, Convex for the database and authentication, and React/Vite for the frontend.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/fakesomebody1/sahabat-kopi-ubud-app)
 
 ## Key Features
 
@@ -99,7 +99,7 @@ The `bun run dev` command is your primary tool for local development. It uses `v
 
 Deploying your application involves two main steps: deploying the Convex backend and deploying the frontend/worker to Cloudflare.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/fakesomebody1/sahabat-kopi-ubud-app)
 
 ### Manual Deployment Steps
 
